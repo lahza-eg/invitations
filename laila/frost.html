@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Laila's Brrrthday Bash</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="You’re invited. Tap to open.">
+<meta property="og:type" content="website"><meta property="og:title" content="Laila’s Brrrthday Bash"><meta property="og:description" content="You’re invited. Tap to open."><meta property="og:url" content="https://lahza-eg.github.io/invitations/laila/frost"><meta property="og:image" content="https://lahza-eg.github.io/invitations/laila/share/frost.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:,"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&family=Imperial+Script&family=Figtree:wght@400;500&display=swap"><link rel="stylesheet" href="kit.css">
+<style>
+:root{--bg:#0d2358;--ink:#eef4ff;--body:Figtree,sans-serif;--display:"Bodoni Moda",serif;--around:#081638;--silver:linear-gradient(100deg,#f7faff,#b9c7de 38%,#fff 55%,#a9b9d4 80%,#f2f6ff)}
+.cover .shade{position:absolute;inset:0;background:radial-gradient(75% 27% at 50% 43%,rgb(16 42 104/.62),transparent),linear-gradient(transparent 70%,#0d2358 99%)}
+.title{position:absolute;inset:27% 0 auto;text-align:center;text-shadow:0 2px 22px rgb(8 22 64/.55)}
+.title p{font-size:16px}.title h1{font:400 clamp(58px,17.4cqi,80px)/.98 var(--display);letter-spacing:-.02em}
+.title h1 i{display:block;font:400 1.12em/.8 "Imperial Script",cursive;letter-spacing:0;margin-bottom:.12em}
+.title h1 small{display:block;font:400 .72em/1.15 var(--display)}
+#ice{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab;transition:opacity 1.6s}
+.open #ice{opacity:0;pointer-events:none}
+#edge{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hint{position:absolute;inset:auto 0 9%;text-align:center;color:#0f2c6e;transition:opacity .5s;pointer-events:none}
+.hint b{display:block;font:400 clamp(46px,13cqi,60px)/1 "Imperial Script",cursive}
+.hint button{pointer-events:auto;min-height:44px;padding:0 16px;text-decoration:underline;text-underline-offset:4px}
+.wiping .hint,.open .hint{opacity:0}.open .hint button{pointer-events:none}
+.when{font:400 clamp(34px,9.6cqi,44px)/1.12 var(--display)}
+/* the window: six panes, one fact in each */
+.window{margin:0 20px;border:2px solid #c9d6ec;display:grid;grid-template-columns:1fr 1fr;background:#c9d6ec;gap:2px;border-radius:230px 230px 4px 4px;overflow:hidden;box-shadow:0 0 0 9px #0d2358,0 0 0 10px #8fa6d0}
+.pane{background:linear-gradient(160deg,#1b3f92,#12306f);padding:24px 14px;min-height:165px;display:grid;place-content:center;text-align:center}
+.pane.arch{grid-column:1/-1;min-height:250px;padding-top:70px}
+.pane b{font:400 62px/1 var(--display)}.pane big{font:400 27px/1.12 var(--display)}.pane span{font-size:15px;opacity:.92}
+.pane .flake{width:46px;margin:0 auto 10px;color:#cfdcf4}
+.pane.lit{background:linear-gradient(160deg,#dfeafc,#b8cff3);color:#0f2c6e;text-decoration:none}
+.dress{position:relative;margin-top:80px;background:#a9c9f1;color:#0d2358;text-align:center;padding-top:52px}
+.dress img{width:100%;margin-top:-150px;-webkit-mask:linear-gradient(transparent 14%,#000 30%);mask:linear-gradient(transparent 14%,#000 30%)}
+.dress h2{position:relative;z-index:1}
+h2{font:400 clamp(44px,12.6cqi,58px)/1 var(--display);letter-spacing:-.02em;margin:10px 0 14px}
+.play{color:#eef4ff}.game{background:radial-gradient(circle at 50% 110%,#3e6fd0,#0d2358 72%)}
+.end{position:relative;overflow:clip}.end img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 100%;-webkit-mask:linear-gradient(transparent,#000 45%);mask:linear-gradient(transparent,#000 45%);opacity:.5}
+.end>div{position:relative}
+</style></head><body><main class="card">
+<header class="cover"><img class="fill" src="art/ballroom.webp" alt="A ballroom with ice chandeliers, falling snow and a white birthday cake"><span class="shade"></span><canvas class="snow"></canvas>
+<div class="title"><p>You are invited to</p><h1><i>Laila’s</i>Brrrthday<small>Bash</small></h1></div>
+<canvas id="edge"></canvas><canvas id="ice"></canvas>
+<div class="hint"><b>Brrr. Wipe the frost</b><button type="button" id="melt">or tap here to melt it</button></div></header>
+<div class="inside">
+<section class="wrap"><p class="when rise">It’s warmer in here.<br>Come on in.</p></section>
+<div class="window rise"><div class="pane arch"><div data-flake="3"></div><span>Friday</span><b>5</b><big>February 2027</big></div>
+<div class="pane"><big>3:00 PM</big><span>in the afternoon</span></div><div class="pane"><big>A villa</big><span>in Sheikh<br>Zayed</span></div>
+<a class="pane lit" data-link="map"><big>Open<br>the map</big></a><a class="pane lit" data-link="cal"><big>Save<br>the date</big></a></div>
+<section class="wrap"><div class="rise" data-count></div></section>
+<section class="dress"><div class="rise"><p>The dress code</p><h2>Chicest<br>winter attire</h2></div><img src="art/wardrobe.webp" alt="White faux fur, royal blue satin gloves and silver ski goggles" loading="lazy"></section>
+<section class="play"><div class="wrap" style="padding-bottom:20px"><div class="rise"><h2>Fun &amp; games</h2><p>There’ll be activities on the day. Warm up those fingers: catch ten snowflakes.</p></div></div><div data-game="catch"></div></section>
+<section class="end"><img src="art/ballroom.webp" alt="" loading="lazy"><div class="wrap"><div class="rise"><h2>Will you<br>brave the cold?</h2><div class="btns"><a class="btn full" data-link="yes">I’ll be there</a><a class="btn" data-link="no">Can’t make it</a></div><p style="margin-top:18px">RSVP to Laila on WhatsApp</p></div></div><p class="by">Made with Lahza</p></section>
+</div></main><script src="kit.js"></script><script>{
+snow($(".snow"),{n:60});
+/* frost: icy glass plus feathered crystals that grow in from the edges */
+const rnd=(a,b)=>a+Math.random()*(b-a);
+function fern(g,x,y,a,len,d){if(len<4||d>3)return;const n=Math.max(4,len/(d?9:13)|0);let px=x,py=y;g.lineWidth=Math.max(.6,1.9-d*.6);
+ for(let i=1;i<=n;i++){a+=rnd(-.05,.05);const s=len/n,nx=px+Math.cos(a)*s,ny=py+Math.sin(a)*s;g.beginPath();g.moveTo(px,py);g.lineTo(nx,ny);g.stroke();
+  const l=len*(d?.36:.4)*(1-i/n)+2;if(d<2){fern(g,nx,ny,a+1.0,l,d+1);fern(g,nx,ny,a-1.0,l,d+1)}px=nx;py=ny}}
+function setup(c){const k=Math.min(devicePixelRatio||1,2),w=c.clientWidth,h=c.clientHeight;c.width=w*k;c.height=h*k;const g=c.getContext("2d");g.scale(k,k);return[g,w,h]}
+function ferns(g,w,h,n,lo,hi){for(let i=0;i<n;i++){const s=i%4,t=Math.random();const p=s==0?[t*w,-4,Math.PI/2]:s==1?[t*w,h+4,-Math.PI/2]:s==2?[-4,t*h,0]:[w+4,t*h,Math.PI];fern(g,p[0],p[1],p[2]+rnd(-.6,.6),rnd(lo,hi),0)}}
+{const[g,w,h]=setup($("#edge"));g.strokeStyle="rgba(235,244,255,.55)";ferns(g,w,h,22,26,64)}
+const ice=$("#ice"),[g,w,h]=setup(ice);
+const gr=g.createLinearGradient(0,0,0,h);gr.addColorStop(0,"#cfe0f8");gr.addColorStop(.5,"#e6f0fd");gr.addColorStop(1,"#c3d8f6");g.fillStyle=gr;g.globalAlpha=.965;g.fillRect(0,0,w,h);g.globalAlpha=1;
+g.strokeStyle="rgba(255,255,255,.85)";ferns(g,w,h,26,110,250);
+for(let i=0;i<500;i++){g.fillStyle=`rgba(255,255,255,${rnd(.2,.8)})`;g.beginPath();g.arc(rnd(0,w),rnd(0,h),rnd(.4,1.7),0,7);g.fill()}
+g.globalCompositeOperation="destination-out";g.lineCap="round";g.lineJoin="round";
+const cols=12,rows=22,hit=new Set;let last=null;
+const at=e=>{const r=ice.getBoundingClientRect();return[(e.clientX-r.left)*w/r.width,(e.clientY-r.top)*h/r.height]};
+function rub(x,y){const[a,b]=last||[x,y];for(const[lw,al]of[[74,.25],[58,.5],[44,1]]){g.lineWidth=lw;g.strokeStyle=`rgba(0,0,0,${al})`;g.beginPath();g.moveTo(a,b);g.lineTo(x+.1,y);g.stroke()}
+ const n=Math.ceil(Math.hypot(x-a,y-b)/14)||1;for(let i=0;i<=n;i++){const cx=a+(x-a)*i/n,cy=b+(y-b)*i/n;for(let q=-1;q<2;q++)for(let r=-1;r<2;r++)hit.add(Math.floor((cx+q*22)/w*cols)+"_"+Math.floor((cy+r*22)/h*rows))}
+ if(Math.random()<.10)drip(x+rnd(-20,20),y+18);last=[x,y];if(hit.size>cols*rows*.34)openPage()}
+function drip(x,y){let l=rnd(30,120),v=rnd(.8,2);const f=()=>{if(l<=0)return;g.lineWidth=3.4;g.strokeStyle="#000";g.beginPath();g.moveTo(x,y);g.lineTo(x,y+=v);g.stroke();l-=v;requestAnimationFrame(f)};f()}
+ice.onpointerdown=e=>{document.body.classList.add("wiping");try{ice.setPointerCapture(e.pointerId)}catch{};last=null;rub(...at(e))};
+ice.onpointermove=e=>{if(last)rub(...at(e))};ice.onpointerup=ice.onpointercancel=()=>{last=null};
+$("#melt").onclick=openPage;
+}</script></body></html>
