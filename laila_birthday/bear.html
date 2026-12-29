@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Laila's Brrrthday Bash</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="You’re invited. Tap to open.">
+<meta property="og:type" content="website"><meta property="og:title" content="Laila’s Brrrthday Bash"><meta property="og:description" content="You’re invited. Tap to open."><meta property="og:url" content="https://lahza-eg.github.io/invitations/laila_birthday/bear"><meta property="og:image" content="https://lahza-eg.github.io/invitations/laila_birthday/share/bear.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:,"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;600&display=swap"><link rel="stylesheet" href="kit.css">
+<style>
+:root{--bg:#082e6a;--ink:#f6f9ff;--body:"DM Sans",sans-serif;--display:"DM Serif Display",serif;--around:#05204c;--ice:#bcd6f5}
+.cover{background:#082d62}
+.cover .bear{position:absolute;inset:auto 0 0;width:100%;-webkit-mask:linear-gradient(transparent,#000 16%);mask:linear-gradient(transparent,#000 16%)}
+.cover::after{content:"";position:absolute;inset:auto 0 0;height:9%;background:linear-gradient(transparent,var(--bg))}
+.shiver{animation:shiver .09s linear infinite}
+@keyframes shiver{0%{transform:translate(calc(var(--k,0)*-5px),0)}50%{transform:translate(calc(var(--k,0)*5px),calc(var(--k,0)*2px)) rotate(calc(var(--k,0)*.5deg))}100%{transform:translate(calc(var(--k,0)*-4px),calc(var(--k,0)*-2px))}}
+.title{position:absolute;inset:5.5% 0 auto;text-align:center;opacity:0;transform:scale(.86);transition:opacity .7s .25s,transform 1s cubic-bezier(.2,1.5,.4,1) .25s}.open .title{opacity:1;transform:none}
+.title h1{font:400 clamp(60px,17.8cqi,82px)/.86 var(--display);letter-spacing:-.03em;margin-top:8px}
+.title .d{margin-top:16px;font-weight:500}
+.pass{position:absolute;inset:7% 16px auto;text-align:center;transition:opacity .25s;overflow:hidden;height:190px}.open .pass{opacity:0}
+.pass p{font-size:19px}.pass b{display:block;font:400 104px/1.15 var(--display);letter-spacing:-.02em;white-space:nowrap}
+#hold{position:absolute;inset:auto 0 4.5%;margin:auto;width:210px;z-index:3;min-height:62px;border-radius:99px;background:#fff;color:#082e6a;font-weight:600;font-size:18px;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;transition:opacity .3s}
+#hold i{position:absolute;inset:0;background:var(--ice);transform-origin:0 0;transform:scaleX(var(--k,0))}#hold span{position:relative}.open #hold{opacity:0;pointer-events:none}
+h2{font:400 clamp(48px,14cqi,66px)/.94 var(--display);letter-spacing:-.025em}
+.sec{padding:66px 24px}.white{background:#fff;color:#082e6a}.ice{background:var(--ice);color:#082e6a}
+.date{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center}.date b{font:400 228px/.74 var(--display);letter-spacing:-.06em;padding-bottom:30px}.date span{font:400 34px/1.04 var(--display)}
+.close{height:470px;overflow:clip;position:relative}.close img{position:absolute;max-width:none}
+.rules{list-style:none;padding:0;margin-top:30px}.rules li{padding:17px 0;border-top:1.5px solid #082e6a;font-size:21px;line-height:1.3}
+.btn{font-weight:600;border-width:1.5px}.btns{justify-content:flex-start}
+.game{background:#0e3f90}
+@media(max-height:740px){.cover .bear{bottom:-74px}.title{top:2.5%}.title h1{font-size:min(13.4cqi,50px)}.title .d{margin-top:9px}.pass{top:4%;height:150px}.pass b{font-size:72px}}
+</style></head><body><main class="card">
+<header class="cover"><div class="shiver" style="position:absolute;inset:0"><img class="bear" src="art/bear.webp" alt="A haughty polar bear in a royal blue bow, pearls and silver ski goggles, seated behind a birthday cake"></div><canvas class="snow"></canvas>
+<div class="pass"><p>She’ll need the password.</p><b id="word" class="shiver">Br</b></div>
+<div class="title"><p>You are invited to</p><h1>Laila’s<br>Brrrthday<br>Bash</h1><p class="d">Friday 5 February, 3 PM</p></div>
+<button id="hold" type="button"><i></i><span>Hold to say brrr</span></button></header>
+<div class="inside">
+<section class="sec white"><div class="date rise"><b>5</b><span>Friday, February 2027<br>3:00 PM</span></div><h2 class="rise" style="margin-top:18px">She’s expecting you.</h2><div class="btns rise"><a class="btn full" data-link="cal" style="background:#082e6a;color:#fff">Save the date</a></div></section>
+<div class="close"><img src="art/bear2.webp" alt="The bear again, chin raised, unimpressed" style="width:176%;left:-34%;top:-318px"></div>
+<section class="sec ice"><h2 class="rise">She will be looking at your outfit.</h2><ul class="rules rise"><li>Dress code: chicest winter attire.</li><li>Pearls and goggles are taken.</li><li>Fur coats, she grew her own.</li></ul></section>
+<section class="sec"><h2 class="rise">She plays to win.</h2><p class="rise" style="margin-top:16px;font-size:19px">Activities and fun games on the day. Get some practice in: catch ten snowflakes.</p></section><div data-game="catch"></div>
+<section class="sec white"><h2 class="rise">Her place, for the day.</h2><p class="rise" style="margin-top:16px;font-size:21px;line-height:1.35">A private villa<br>Sheikh Zayed</p><div class="btns rise"><a class="btn full" data-link="map" style="background:#082e6a;color:#fff">Open the map</a></div></section>
+<section class="sec" style="padding-bottom:0"><div data-count class="rise"></div><h2 class="rise" style="margin-top:58px">Don’t keep a bear waiting.</h2><div class="btns rise"><a class="btn full" data-link="yes">Tell her I’m coming</a><a class="btn" data-link="no">Break the news</a></div><p class="rise" style="margin-top:18px">RSVP to Laila on WhatsApp</p></section>
+<img src="art/bear.webp" alt="" loading="lazy" style="width:100%;margin-top:-90px;-webkit-mask:linear-gradient(transparent 18%,#000 34%);mask:linear-gradient(transparent 18%,#000 34%)"><p class="by">Made with Lahza</p>
+</div></main><script src="kit.js"></script><script>{
+const sn=snow($(".snow"),{n:60}),root=document.documentElement,w=$("#word"),b=$("#hold");let k=0,on=false;
+const step=()=>{k=Math.max(0,Math.min(1,k+(on?.0105:-.03)));root.style.setProperty("--k",calm?0:k.toFixed(3));w.textContent="B"+"r".repeat(1+Math.round(k*9));if(on)sn.gust(k*3);
+ if(k>=1&&!document.body.classList.contains("open")){on=false;sn.gust(9);navigator.vibrate?.(120);openPage()}if(on||k>0)requestAnimationFrame(step)};
+const go=e=>{e.preventDefault();if(!on){on=true;step()}},stop=()=>on=false;b.onpointerdown=e=>{try{b.setPointerCapture(e.pointerId)}catch{}go(e)};b.onpointerup=b.onpointercancel=stop;b.onkeydown=e=>{if(e.key==" "||e.key=="Enter")go(e)};b.onkeyup=stop;b.oncontextmenu=e=>e.preventDefault();
+/* a quick tap also counts: it says brrr for you */
+let t0;b.addEventListener("pointerdown",()=>t0=Date.now());b.onclick=()=>{if(Date.now()-t0<350||!t0){on=true;step()}};
+}</script></body></html>

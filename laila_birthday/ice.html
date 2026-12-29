@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Laila's Brrrthday Bash</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="You’re invited. Tap to open.">
+<meta property="og:type" content="website"><meta property="og:title" content="Laila’s Brrrthday Bash"><meta property="og:description" content="You’re invited. Tap to open."><meta property="og:url" content="https://lahza-eg.github.io/invitations/laila_birthday/ice"><meta property="og:image" content="https://lahza-eg.github.io/invitations/laila_birthday/share/ice.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:,"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Ballet:opsz@16..72&family=Cormorant+Infant:wght@400;500&family=Petit+Formal+Script&family=Outfit:wght@300;400;500&display=swap"><link rel="stylesheet" href="kit.css">
+<style>
+:root{--bg:#c6dcf5;--ink:#0b2a6c;--body:Outfit,sans-serif;--display:"Cormorant Infant",serif;--around:#7ea5da}
+.back{position:sticky;top:0;height:100svh;min-height:600px;margin-bottom:-100svh;overflow:clip;z-index:0}
+.cover{z-index:1}
+.title{position:absolute;inset:29.5% 0 auto;text-align:center}
+.title h1{font:500 clamp(52px,15.4cqi,70px)/.95 var(--display);letter-spacing:-.03em}.title h1 i{display:block;font:400 clamp(50px,14.6cqi,66px)/1.2 "Petit Formal Script",cursive;letter-spacing:0}
+.title p{font-size:17px}
+#shards{position:absolute;inset:0;z-index:3;cursor:pointer;width:100%;display:block;touch-action:manipulation}
+#shards .p{position:absolute;inset:0;transition:transform 1.5s cubic-bezier(.45,.02,.8,.5),opacity .5s ease 1s}
+#shards .p img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#cracks{position:absolute;inset:0;width:100%;height:100%;z-index:4;pointer-events:none;transition:opacity .2s}
+#cracks path{fill:none;stroke:#fff;stroke-linejoin:round;filter:drop-shadow(1px 1px 0 rgb(11 42 108/.5))}
+.open #cracks{opacity:0}.done #shards{display:none}
+.say{position:absolute;z-index:5;inset:39% 0 auto;text-align:center;pointer-events:none;transition:opacity .2s;font:500 clamp(40px,11.6cqi,52px)/1 var(--display);letter-spacing:-.02em}.say small{display:block;font:400 17px/1.4 var(--body);letter-spacing:0;margin-top:12px}.open .say{opacity:0}
+.thump{animation:th .28s}@keyframes th{30%{transform:translate(5px,4px) scale(1.012)}60%{transform:translate(-4px,-2px)}}
+.inside{z-index:2;padding:26vh 18px 30px;display:grid;gap:26vh}
+.slab{position:relative;padding:54px 24px;text-align:center;border-radius:26px;background:rgb(238 246 255/.8);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:inset 0 0 0 1.5px #fff,inset 0 22px 50px rgb(255 255 255/.7),0 26px 50px rgb(11 42 108/.28)}
+.slab::before{content:"";position:absolute;inset:10px;border-radius:18px;border:1px solid rgb(120 155 205/.6);pointer-events:none}
+h2{font:500 clamp(42px,12cqi,54px)/.98 var(--display);letter-spacing:-.03em}
+.five{font:400 180px/.8 var(--display);letter-spacing:-.05em;margin:8px 0 20px}
+.slab p{margin-top:12px}.game{border-radius:26px;background:rgb(14 52 130/.88);color:#fff}
+</style></head><body><main class="card">
+<div class="back"><img class="fill" src="art/ice.webp" alt="White roses, blue petals and a silver ribbon frozen in clear ice"></div>
+<header class="cover"><div class="title"><p>You are invited to</p><h1><i>Laila’s</i>Brrrthday<br>Bash</h1><p style="margin-top:14px">Friday 5 February, 3 PM</p></div>
+<div id="shards" role="button" tabindex="0" aria-label="Tap three times to break the ice"></div><svg id="cracks" aria-hidden="true"></svg><p class="say"><span>Break the ice</span><small>Tap it. Harder.</small></p></header>
+<div class="inside">
+<section class="slab rise"><p style="margin:0">Friday</p><div class="five">5</div><h2>February 2027</h2><p style="font-size:20px">3:00 PM</p><div class="btns"><a class="btn" data-link="cal">Save the date</a></div></section>
+<section class="slab rise"><p style="margin:0">Dress code</p><h2 style="margin-top:12px">Chicest winter attire</h2><p>Look like something worth preserving.</p></section>
+<section class="slab rise"><h2>A private villa</h2><p>Sheikh Zayed</p><div class="btns"><a class="btn full" data-link="map">Open the map</a></div></section>
+<section><div class="slab rise" style="margin-bottom:14px"><h2>Ice breakers</h2><p>Activities and fun games on the day. Here’s one for now: catch ten snowflakes.</p></div><div data-game="catch"></div></section>
+<section class="slab rise"><div data-count></div><h2 style="margin-top:44px">Will you melt<br>our hearts?</h2><div class="btns"><a class="btn full" data-link="yes">I’ll be there</a><a class="btn" data-link="no">Can’t make it</a></div><p>RSVP to Laila on WhatsApp</p><p style="font-size:13px;margin-top:30px">Made with Lahza</p></section>
+</div></main><script src="kit.js"></script><script>{
+const box=$("#shards"),svg=$("#cracks"),cov=$(".cover");let hits=0,busy=false;const W=()=>box.clientWidth,H=()=>box.clientHeight,R=(a,b)=>a+Math.random()*(b-a);
+const sheet='<img src="art/ice-solid.webp" alt="">';box.innerHTML=`<div class="p">${sheet}</div>`;
+/* a jagged ray from the tap to beyond the edge */
+function ray(x,y,a,len){const p=[[x,y]];let d=0;while(d<len){d+=R(26,60);const j=R(-13,13);p.push([x+Math.cos(a)*d-Math.sin(a)*j,y+Math.sin(a)*d+Math.cos(a)*j])}return p}
+const D=p=>"M"+p.map(q=>q.map(v=>v.toFixed(1)).join(" ")).join("L");
+function crack(x,y,n,len){for(let i=0;i<n;i++){const a=i/n*6.283+R(-.3,.3),l=len*R(.5,1),p=ray(x,y,a,l);svg.insertAdjacentHTML("beforeend",`<path stroke-width="${R(1.2,2.8)}" d="${D(p)}"/>`);if(p.length>3){const m=p[p.length/2|0];svg.insertAdjacentHTML("beforeend",`<path stroke-width="1" d="${D(ray(m[0],m[1],a+R(.5,1)*(i%2?1:-1),l*.35))}"/>`)}}}
+function shatter(x,y){const n=13,L=Math.hypot(W(),H())*1.1,rays=Array.from({length:n},(_,i)=>ray(x,y,i/n*6.283,L));let h="";const mv=[];
+ for(let i=0;i<n;i++){const a=rays[i],b=rays[(i+1)%n],k=3+(i%3);const inner=[...a.slice(0,k),...b.slice(0,k).reverse()],outer=[...a.slice(k-1),...b.slice(k-1).reverse()];
+  for(const [q,s] of [[inner,1],[outer,0]]){h+=`<div class="p" style="clip-path:polygon(${q.map(v=>v[0].toFixed(1)+"px "+v[1].toFixed(1)+"px").join(",")});transition-delay:${s?0:R(.05,.4).toFixed(2)}s,1s">${sheet}</div>`;const t=(i+.5)/n*6.283;mv.push(`translate(${Math.cos(t)*R(20,90)}px,${H()*R(.7,1.2)}px) rotate(${R(-38,38)}deg)`)}}
+ box.innerHTML=h;const ps=$$(".p",box);void box.offsetWidth;requestAnimationFrame(()=>requestAnimationFrame(()=>ps.forEach((e,i)=>{e.style.transform=mv[i];e.style.opacity=0})))}
+function hit(x,y){if(busy||document.body.classList.contains("open"))return;hits++;navigator.vibrate?.(hits*30);cov.classList.remove("thump");void cov.offsetWidth;cov.classList.add("thump");
+ if(hits<3){crack(x,y,hits==1?7:10,hits==1?170:380);$(".say span").textContent=hits==1?"Nearly":"One more"}
+ else{busy=true;crack(x,y,12,700);setTimeout(()=>{shatter(x,y);openPage();setTimeout(()=>document.body.classList.add("done"),2000)},130)}}
+box.onpointerdown=e=>{const r=box.getBoundingClientRect();hit(e.clientX-r.left,e.clientY-r.top)};window.forceOpen=()=>hit(W()*R(.3,.7),H()*R(.3,.6));box.onkeydown=e=>{if(e.key=="Enter"||e.key==" "){e.preventDefault();e.stopPropagation();forceOpen()}};
+}</script></body></html>
