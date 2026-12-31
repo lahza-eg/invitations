@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jana & Adam: a box with your name on it</title>
+<meta name="robots" content="noindex,nofollow"><meta name="description" content="You’re invited. Tap to open.">
+<meta property="og:type" content="website"><meta property="og:title" content="Jana &amp; Adam"><meta property="og:description" content="You’re invited. Tap to open."><meta property="og:url" content="https://lahza-eg.github.io/invitations/jana-adam/"><meta property="og:image" content="https://lahza-eg.github.io/invitations/jana-adam/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:,"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Oleo+Script+Swash+Caps:wght@400;700&family=Nunito+Sans:wght@400;600;700&display=swap"><link rel="stylesheet" href="kit.css">
+<style>
+:root{--bg:#f9c9cb;--ink:#7a0f1d;--cherry:#c31a2c;--pist:#c5d59c;--dpist:#49602b;--cream:#fff3dc;--body:"Nunito Sans",sans-serif;--display:Caprasimo,serif;--around:#eba9ae}
+.cover{touch-action:none;background:repeating-linear-gradient(90deg,rgb(255 255 255/.34) 0 24px,transparent 24px 48px),repeating-linear-gradient(rgb(255 255 255/.34) 0 24px,transparent 24px 48px),#f4b0b5}.open .cover{touch-action:auto}
+.cover::before{content:"";position:absolute;inset:0;background:radial-gradient(80% 50% at 40% 45%,transparent,rgb(150 30 50/.16))}
+.t{position:absolute;inset:calc(5% + var(--st)) 14px auto;text-align:center;transition:opacity .3s,transform .6s}
+.t h1{font:400 clamp(43px,12.8cqi,60px)/.95 var(--display);letter-spacing:-.015em}.t p{margin-top:8px;font-weight:600}
+.t2{opacity:0;transform:translateY(12px)}.open .t1{opacity:0}.open .t2{opacity:1;transform:none;transition-delay:.9s}
+#box{position:absolute;left:50%;top:calc(53% + var(--st)*.12);width:92cqi;height:92cqi;translate:-50% -50%;cursor:grab}
+#box>*{position:absolute;inset:0;width:100%;height:100%}
+#cake{border-radius:4px;box-shadow:0 26px 40px -14px rgb(110 20 40/.55),0 4px 10px rgb(110 20 40/.3)}
+#pipe{font:700 23cqi/1 "Oleo Script Swash Caps",cursive;overflow:visible}
+#pipe text{fill:none;stroke-linecap:round;stroke-linejoin:round;text-anchor:middle;font:400 113px "Oleo Script Swash Caps",cursive}
+#lid{pointer-events:none;border-radius:7px;transition:transform 1.25s cubic-bezier(.5,-.02,.3,1),opacity .4s ease .85s;filter:drop-shadow(0 22px 22px rgb(110 20 40/.45))}
+.open #lid{transform:translate(34%,-150%) rotate(24deg) scale(1.25);opacity:0}
+.under{position:absolute;inset:auto 0 calc(5% + var(--sb));text-align:center}.under .a{font:400 27px/1.1 var(--display);transition:opacity .3s}.under .z{position:absolute;pointer-events:none;inset:0;opacity:0;font-weight:700;font-size:19px;transition:opacity .6s 1.2s}.open .under .z{opacity:1}.open .under .a,.open .under .tap{opacity:0;pointer-events:none}
+.sc{position:relative;padding:56px 24px 64px}
+.sc::before{content:"";position:absolute;inset:-17px 0 auto;height:18px;background:radial-gradient(circle at 50% 100%,var(--c) 0 17px,transparent 17.6px) 50% 0/36px 18px repeat-x}
+.sc{background:var(--c)}
+h2{font:400 clamp(42px,12.2cqi,56px)/.98 var(--display);letter-spacing:-.015em}
+.sc p{font-size:18px;line-height:1.42;margin-top:12px}
+.btn{font-weight:700;border-width:2px}.btn.full{background:var(--cherry);color:#fff7e8;border-color:var(--cherry)}
+.day b{display:block;font:400 min(48cqi,220px)/.8 var(--display);letter-spacing:-.05em;color:var(--cherry);margin:4px 0 18px -6px}
+/* the evening, as a cake: first tier on top */
+.tiers{margin:28px -6px 0;padding:0;list-style:none;display:flex;flex-direction:column;align-items:center}
+.tiers li{position:relative;width:var(--w);padding:20px 14px 15px;text-align:center;background:linear-gradient(90deg,#f3d9b2,#fff8e8 22% 62%,#efd2a8);border-radius:9px 9px 0 0/7px 7px 0 0;color:#5f1420}
+.tiers li::before{content:"";position:absolute;inset:-7px -5px auto;height:18px;background:radial-gradient(circle at 50% 30%,#fff 0 3px,#fbe6c6 6px,#eec9a0 9.4px,transparent 10px) 50% 0/18px 18px repeat-x}
+.tiers li:nth-child(even){background:linear-gradient(90deg,#e58f97,#fbc3c4 22% 62%,#dd838c)}
+.tiers li:nth-child(even)::before{background:radial-gradient(circle at 50% 30%,#ffe9e6 0 3px,#f7b0b3 6px,#e58f97 9.4px,transparent 10px) 50% 0/18px 18px repeat-x}
+.tiers b{display:block;font:400 21px/1 var(--display);color:var(--cherry)}.tiers strong{display:block;font:400 25px/1.05 var(--display);margin-top:3px}
+.tiers li:nth-child(even) b{color:#8d0f1f}
+.tiers .ch{width:44px;height:52px;margin-bottom:-3px;position:relative;z-index:1}
+.stand{width:104%;height:13px;border-radius:99px;background:linear-gradient(#fffdf6,#d9c4a0);box-shadow:0 16px 18px -8px rgb(50 70 20/.5)}
+.pic{position:relative;height:66cqi;overflow:clip}.pic img{position:absolute;max-width:none;width:170%;left:-35%;top:-6cqi}
+[data-count]{--num:400 42px/1 var(--display);margin-bottom:36px}[data-count] b{color:var(--cherry)}[data-count] span{font-weight:600}
+@media(max-height:680px){.t h1{font-size:40px}#box{width:84cqi;height:84cqi}}
+.film .t h1{font-size:50px}.film #box{width:80cqi;height:80cqi;top:51.5%}.film .under{bottom:104px}.film .t p{display:none}
+</style></head><body><main class="card">
+<header class="cover" id="cv">
+<div class="t t1"><h1>There’s a box<br>for you</h1><p>Handle like good news.</p></div><div class="t t2"><h1>They’re getting<br>married!</h1></div>
+<div id="box"><img id="cake" src="art/cake.webp" alt="A round cake in a pistachio box, piped cream, pink swags and cherries"><svg id="pipe" viewBox="0 0 700 700" role="img" aria-label="Jana and Adam, piped in icing"><defs><filter id="ice" x="-10%" y="-10%" width="120%" height="125%"><feGaussianBlur in="SourceAlpha" stdDeviation="5" result="b"/><feSpecularLighting in="b" surfaceScale="6" specularConstant=".95" specularExponent="17" lighting-color="#fff" result="s"><fePointLight x="180" y="-160" z="330"/></feSpecularLighting><feComposite in="s" in2="SourceAlpha" operator="in" result="s2"/><feDropShadow in="SourceGraphic" dx="2.5" dy="6" stdDeviation="3.2" flood-color="#7a3b1c" flood-opacity=".5" result="d"/><feMerge><feMergeNode in="d"/><feMergeNode in="s2"/></feMerge></filter><mask id="wr" maskUnits="userSpaceOnUse" x="0" y="0" width="700" height="700"><g fill="none" stroke="#fff" stroke-width="150"><path id="w1" pathLength="1" stroke-dasharray="1.05" stroke-dashoffset="1.05" d="M130 268H570"/><path id="w2" pathLength="1" stroke-dasharray="1.05" stroke-dashoffset="1.05" d="M110 422H600"/></g></mask></defs>
+<g mask="url(#wr)"><g filter="url(#ice)"><text x="340" y="312" style="stroke:#c31a2c;stroke-width:9;fill:#c31a2c">Jana</text><text x="345" y="450" style="stroke:#c31a2c;stroke-width:9;fill:#c31a2c">&amp; Adam</text></g></g></svg>
+<canvas id="lid"></canvas></div>
+<div class="under"><p class="a">Pull the ribbon</p><button class="tap" id="auto" type="button">or tap, and we’ll untie it</button><p class="z">Saturday 12 June 2027</p></div></header>
+<div class="inside">
+<section class="sc day" style="--c:#fff3dc;padding-top:64px"><p style="font-weight:700;margin:0" class="rise">Best before midnight,</p><b class="rise">12</b><h2 class="rise" style="font-size:min(11cqi,50px)">June 2027.<br>Saturday, 7&nbsp;PM</h2><div class="btns rise"><a class="btn full" data-link="cal">Save the date</a></div></section>
+<section class="sc" style="--c:#c5d59c;color:#3c5122"><h2 class="rise">The evening, in layers</h2><ol class="tiers rise"><svg class="ch" viewBox="0 0 44 52" aria-hidden="true"><path d="M22 30C22 14 28 6 38 2" fill="none" stroke="#49602b" stroke-width="2.6" stroke-linecap="round"/><circle cx="22" cy="37" r="14" fill="#c31a2c"/><ellipse cx="17" cy="32" rx="4" ry="3" fill="#ffb7b3"/></svg><li style="--w:46%"><b>7:00</b><strong>The vows</strong></li><li style="--w:64%"><b>8:00</b><strong>Dinner</strong></li><li style="--w:82%"><b>9:30</b><strong>The first dance</strong></li><li style="--w:98%"><b>11:00</b><strong>The cake. Obviously.</strong></li><div class="stand"></div></ol></section>
+<div class="pic"><img src="art/cake.webp" alt="Cherries and piped cream, close up"></div>
+<section class="sc" style="--c:#f9c9cb"><h2 class="rise">Dress like icing</h2><p class="rise">Pastels, ruffles, a little sugar.<br>The white layer is Jana’s.</p></section>
+<section class="sc" style="--c:#c5d59c;color:#3c5122"><h2 class="rise">Orchard Pavilion</h2><p class="rise">This side up. Arrive hungry.</p><div class="btns rise"><a class="btn full" data-link="map" style="background:#3c5122;border-color:#3c5122">Open the map</a></div></section>
+<section class="sc" style="--c:#fff3dc"><div data-count class="rise"></div><h2 class="rise">Shall we save you a slice?</h2><div class="btns rise"><a class="btn full" data-link="yes">A big one</a><a class="btn" data-link="no">I can’t make it</a></div><p class="rise" style="font-size:16px">Replies go to Jana on WhatsApp</p></section><p class="by" style="background:#fff3dc">Made with Lahza</p>
+</div></main>
+<script>window.W={title:"Jana & Adam's wedding",iso:"2027-06-12T19:00:00+03:00",hours:6,place:"Orchard Pavilion",yes:"Save me a slice. A big one. 🍒",no:"I can't make it, so sorry. Eat my slice for me. 🍒"}</script>
+<script src="kit.js"></script><script>{
+/* the lid: pistachio card, a satin cross and a bow that comes undone as the tail is pulled */
+const cv=$("#cv"),lid=$("#lid"),PAD=.24;lid.style.cssText="inset:-24%;width:148%;height:148%";const S=stage(lid);
+let k=0,kv=0,tail=[0,0],pull=[0,0],T=0,gone=false,slide=0,busy=false;const R=seeded(12),grain=document.createElement("canvas");grain.width=grain.height=220;{const g=grain.getContext("2d"),d=g.createImageData(220,220);for(let i=0;i<d.data.length;i+=4){const v=R()>.5?255:0;d.data[i]=d.data[i+1]=d.data[i+2]=v;d.data[i+3]=R()*17}g.putImageData(d,0,0)}
+const RED=["#7d0a19","#b91729","#e24650","#f58a86"];
+const satin=(g,x0,y0,x1,y1,flip)=>{const q=g.createLinearGradient(x0,y0,x1,y1),c=flip?[0,.2,.45,.62,.82,1].map(v=>1-v):[0,.2,.45,.62,.82,1];[RED[1],RED[2],RED[1],RED[3],RED[1],RED[0]].forEach((h,i)=>q.addColorStop(clamp(c[i]),h));return q};
+function band(g,x,y,w,h,v){g.save();g.shadowColor="rgba(60,40,10,.4)";g.shadowBlur=6;g.shadowOffsetY=3;g.fillStyle=v?satin(g,x,0,x+w,0):satin(g,0,y,0,y+h);g.fillRect(x,y,w,h);g.restore();g.fillStyle="rgba(255,214,205,.35)";v?(g.fillRect(x+w*.07,y,1.6,h),g.fillRect(x+w*.91,y,1.6,h)):(g.fillRect(x,y+h*.09,w,1.6),g.fillRect(x,y+h*.89,w,1.6))}
+/* a ribbon drawn along a curve, wide and folded */
+function strip(g,p,w,twist){const n=30,L=[],M=[];const at=t=>{const a=(1-t)**3,b=3*(1-t)**2*t,c=3*(1-t)*t*t,d=t**3;return[a*p[0][0]+b*p[1][0]+c*p[2][0]+d*p[3][0],a*p[0][1]+b*p[1][1]+c*p[2][1]+d*p[3][1]]};
+ for(let i=0;i<=n;i++){const t=i/n,q=at(t),r=at(Math.min(1,t+.01)),s=at(Math.max(0,t-.01)),dx=r[0]-s[0],dy=r[1]-s[1],l=Math.hypot(dx,dy)||1,ww=w*(.42+.58*Math.min(1,t*3.2))*(1+.12*Math.sin(t*7+twist));L.push([q[0]-dy/l*ww/2,q[1]+dx/l*ww/2]);M.push([q[0]+dy/l*ww/2,q[1]-dx/l*ww/2])}
+ g.save();g.shadowColor="rgba(60,30,10,.45)";g.shadowBlur=9;g.shadowOffsetY=5;g.beginPath();L.forEach((q,i)=>i?g.lineTo(...q):g.moveTo(...q));const e=at(1),f=at(.93);g.lineTo(f[0],f[1]);M.reverse().forEach(q=>g.lineTo(...q));M.reverse();g.closePath();g.fillStyle=RED[1];g.fill();g.restore();
+ for(let i=0;i<n-1;i++){const t=i/n,b=.5+.5*Math.sin(t*9+twist*1.7);g.globalAlpha=.55*b;g.fillStyle=RED[3];const m=(a,c,u)=>[a[0]+(c[0]-a[0])*u,a[1]+(c[1]-a[1])*u];g.beginPath();g.moveTo(...m(L[i],M[i],.24));g.lineTo(...m(L[i+1],M[i+1],.24));g.lineTo(...m(L[i+1],M[i+1],.52));g.lineTo(...m(L[i],M[i],.52));g.fill();g.globalAlpha=.5*(1-b);g.fillStyle=RED[0];g.beginPath();g.moveTo(...m(L[i],M[i],.62));g.lineTo(...m(L[i+1],M[i+1],.62));g.lineTo(...m(L[i+1],M[i+1],.98));g.lineTo(...m(L[i],M[i],.98));g.fill()}g.globalAlpha=1}
+function loopBow(g,s,d,a){/* one loop of the bow: s size, d side, a droop */ if(s<4)return;g.save();g.rotate(a*d);g.scale(d,1);
+ g.save();g.shadowColor="rgba(60,30,10,.5)";g.shadowBlur=12;g.shadowOffsetY=7;const o=()=>{g.beginPath();g.moveTo(0,0);g.bezierCurveTo(s*.3,-s*.62,s*1.05,-s*.82,s*1.16,-s*.28);g.bezierCurveTo(s*1.24,s*.2,s*.62,s*.42,0,s*.06);g.closePath()};o();let q=g.createLinearGradient(0,-s*.6,s*.5,s*.4);q.addColorStop(0,RED[2]);q.addColorStop(.3,RED[1]);q.addColorStop(.55,RED[3]);q.addColorStop(.75,RED[1]);q.addColorStop(1,RED[0]);g.fillStyle=q;g.fill();g.restore();
+ g.beginPath();g.moveTo(s*.16,-s*.03);g.bezierCurveTo(s*.42,-s*.4,s*.88,-s*.52,s*.93,-s*.2);g.bezierCurveTo(s*.95,s*.06,s*.5,s*.17,s*.16,-s*.03);q=g.createLinearGradient(s*.2,-s*.4,s*.9,s*.1);q.addColorStop(0,"#5d0511");q.addColorStop(1,"#a11324");g.fillStyle=q;g.fill();
+ g.lineCap="round";for(const[c,w,al]of[[RED[3],2.6,.85],[RED[0],2,.6]]){g.strokeStyle=c;g.globalAlpha=al;g.lineWidth=w;g.beginPath();const f=c===RED[3]?0:s*.05;g.moveTo(s*.05,-s*.06+f);g.bezierCurveTo(s*.34,-s*.5+f,s*.8,-s*.68+f,s*1.02,-s*.42+f);g.stroke();g.beginPath();g.moveTo(s*.06,s*.05+f);g.quadraticCurveTo(s*.45,s*.27+f*.4,s*.8,s*.13+f*.4);g.stroke()}g.restore()}
+function draw(){const g=S.g,W=S.w,B=W/1.48,p=(W-B)/2,c=W/2;g.clearRect(0,0,W,W);g.save();
+ if(!lidOff){g.save();g.beginPath();g.roundRect(p-5,p-5,B+10,B+10,8);const q=g.createLinearGradient(p,p,p+B,p+B);q.addColorStop(0,"#d6e2b0");q.addColorStop(.5,"#c5d59c");q.addColorStop(1,"#aec180");g.fillStyle=q;g.fill();g.clip();g.fillStyle=g.createPattern(grain,"repeat");g.fillRect(p-5,p-5,B+10,B+10);g.strokeStyle="rgba(255,255,240,.7)";g.lineWidth=2.4;g.strokeRect(p-2,p-2,B+4,B+4);g.strokeStyle="rgba(80,105,45,.35)";g.lineWidth=1.4;g.strokeRect(p+9,p+9,B-18,B-18);
+  g.restore()}
+ const w=B*.115,s=slide;g.globalAlpha=clamp(1.6-s*1.6);const sh=s*W*.85;
+ if(s<1){g.save();g.beginPath();g.rect(p-5,p-5,B+10,B+10);if(s>0){}else g.clip();band(g,c-w/2,p-5-sh,w,B/2+5,true);band(g,c-w/2,c+sh,w,B/2+5,true);band(g,p-5-sh,c-w/2,B/2+5,w,false);band(g,c+sh,c-w/2,B/2+5,w,false);g.restore()}
+ g.translate(c,c);const wob=calm?0:Math.sin(T*1.5)*.02,ls=B*.3*(1-ease(k)),kx=pull[0]*.16*k,ky=pull[1]*.16*k;
+ if(k<.999&&s<=0){g.translate(kx,ky);
+  strip(g,[[0,0],[-B*.09,B*.13],[-B*.16*(1-k*.3),B*.2],[-B*.17+k*B*.05,B*.35*(1-k*.75)]],w*.92,1+T*.2);
+  strip(g,[[0,0],[B*.06+pull[0]*.2,B*.13+pull[1]*.1],[tail[0]*.7,tail[1]*.55],[tail[0],tail[1]]],w*.92,2.4+T*.25);
+  loopBow(g,ls*(1+wob),-1,-.02+k*.7);loopBow(g,ls*(1-wob),1,.02+k*.9);
+  const z=w*.62*(1-k*.45);g.save();g.shadowColor="rgba(60,30,10,.5)";g.shadowBlur=8;g.shadowOffsetY=4;g.beginPath();g.roundRect(-z,-z*.92,z*2,z*1.84,z*.55);g.fillStyle=satin(g,-z,-z,z,z);g.fill();g.restore();g.strokeStyle="rgba(90,5,18,.55)";g.lineWidth=1.5;for(const q of[-.42,.05,.5]){g.beginPath();g.moveTo(z*q,-z*.8);g.quadraticCurveTo(z*(q+.18),0,z*q,z*.8);g.stroke()}}
+ g.restore()}
+let lidOff=false;const rest=()=>{const B=S.w/1.48;return[B*.2,B*.36]};tail=rest();let hold=false;S.onfit=()=>{if(!hold)tail=rest()};
+loop(cv,(dt,t)=>{T+=dt;if(!hold&&!busy&&!gone){const r=rest();k+=(0-k)*Math.min(1,dt*7);for(const i of[0,1]){tail[i]+=(r[i]-tail[i])*Math.min(1,dt*9);pull[i]*=1-Math.min(1,dt*9)}}draw();if(isOpen()&&slide>=1&&T>end)return false});let end=1e9;
+function undo(){if(gone)return;gone=true;hold=false;navigator.vibrate?.(25);tween(.16,q=>{k=mix(k,1,q)}).then(()=>{k=1;return tween(.42,q=>{slide=Math.max(.001,q)},q=>q*q)}).then(()=>{slide=1;end=T+3;openPage();setTimeout(()=>{tween(.55,q=>$("#w1").style.strokeDashoffset=1.05*(1-q)).then(()=>tween(.7,q=>$("#w2").style.strokeDashoffset=1.05*(1-q)))},620)})}
+function set(dx,dy){const B=S.w/1.48,r=rest();pull=[dx,dy];tail=[r[0]+dx,r[1]+dy];k=clamp((Math.hypot(dx,dy)-8)/(B*.38));if(k>=1)undo()}
+gesture(cv,(m,o)=>{if(gone||isOpen())return;if(m=="down")hold=true;if(m=="move"&&hold)set(o.tx,o.ty);if(m=="up")hold=false});
+$("#auto").onclick=()=>{if(gone||busy)return;busy=true;const B=S.w/1.48;tween(.95,q=>{if(!gone)set(B*.16*q,B*.42*q)})};
+}</script></body></html>

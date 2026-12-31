@@ -1,0 +1,31 @@
+/* Shared mechanics only. Every invitation brings its own colours, type, art and layout. */
+*{box-sizing:border-box;min-width:0;margin:0}
+:root{--st:0px;--sb:0px}
+.film{--st:74px;--sb:112px} /* recording: keep clear of the app's own buttons */
+.film #auto{visibility:hidden}
+html{background:var(--around,var(--bg));-webkit-text-size-adjust:100%}
+body{background:var(--around,var(--bg));color:var(--ink);font:400 17px/1.5 var(--body);overflow-x:clip;-webkit-font-smoothing:antialiased;font-synthesis:none}
+body:not(.open){height:100svh;overflow:hidden}
+img{display:block;max-width:100%;-webkit-user-drag:none;user-select:none;-webkit-user-select:none}
+svg{display:block}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
+:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.card{position:relative;width:100%;margin-inline:auto;background:var(--bg);overflow:clip;container-type:inline-size}
+@media(min-width:600px){.card{max-width:clamp(340px,52svh,460px);box-shadow:0 0 90px rgb(0 0 0/.28)}}
+.cover{position:relative;height:100svh;min-height:580px;overflow:clip;isolation:isolate;user-select:none;-webkit-user-select:none}
+.fill{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+canvas{display:block}
+.inside{position:relative}
+body:not(.open) .inside{visibility:hidden}
+.rise{opacity:0;transform:translateY(20px);transition:opacity .8s,transform 1s cubic-bezier(.2,.8,.2,1)}
+.rise.in{opacity:1;transform:none}
+[data-count]{display:flex;justify-content:center;gap:10px}
+[data-count] div{flex:1;max-width:84px;text-align:center}
+[data-count] b{display:block;font:var(--num,400 36px/1.1 var(--display));font-variant-numeric:lining-nums tabular-nums}
+[data-count] span{font-size:14px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:9px 22px;border-radius:99px;border:1px solid currentColor;text-decoration:none;font-size:16px;line-height:1.2}
+.tap{min-height:44px;padding:0 14px;text-decoration:underline;text-underline-offset:4px;font-size:16px}
+.by{font-size:13px;opacity:.75;padding:22px 20px 30px;text-align:center}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01s!important;animation-iteration-count:1!important;transition-duration:.01s!important;transition-delay:0s!important}}

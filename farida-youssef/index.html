@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Farida & Youssef: lift the veil</title>
+<meta name="robots" content="noindex,nofollow"><meta name="description" content="You’re invited. Tap to open.">
+<meta property="og:type" content="website"><meta property="og:title" content="Farida &amp; Youssef"><meta property="og:description" content="You’re invited. Tap to open."><meta property="og:url" content="https://lahza-eg.github.io/invitations/farida-youssef/"><meta property="og:image" content="https://lahza-eg.github.io/invitations/farida-youssef/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:,"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300;1,6..72,400&family=Figtree:wght@400;500&display=swap"><link rel="stylesheet" href="kit.css">
+<style>
+:root{--bg:#f6ddc6;--ink:#6b2c2a;--coral:#d9534a;--body:Figtree,sans-serif;--display:Newsreader,serif;--around:#e9c3a8}
+.cover{touch-action:none;background:#ecd0b4}.open .cover{touch-action:auto}
+.cover .fill{object-position:50% 100%}
+.film .cover .fill{height:106%}
+#veil{position:absolute;inset:0;width:100%;height:100%;cursor:grab;z-index:3}.gone #veil{display:none}
+.names{position:absolute;inset:calc(7% + var(--st)) 0 auto 26px;z-index:1}
+.names h1{font:italic 300 clamp(72px,21.5cqi,100px)/.84 var(--display);letter-spacing:-.045em}.names h1 span{display:block}.names h1 span+span{padding-left:.62em}
+.names p{font-size:17px;font-weight:500;margin-top:14px;padding-left:4px}
+.hint{position:absolute;inset:auto 0 calc(5% + var(--sb));z-index:4;text-align:center;transition:opacity .35s;pointer-events:none;color:#7a2f2b}
+.hint svg{margin:0 auto 6px;animation:up 1.7s ease-in-out infinite}@keyframes up{50%{transform:translateY(-9px)}}
+.hint b{display:block;font:italic 400 40px/1 var(--display);letter-spacing:-.02em}.hint button{pointer-events:auto}
+.lifting .hint,.open .hint{opacity:0}.open .hint button{pointer-events:none}
+.fact{position:relative;padding:54px 26px;overflow:clip}
+.fact small{display:block;font:italic 400 24px/1.1 var(--display);color:var(--coral)}
+.fact h2{font:italic 300 clamp(50px,14.6cqi,68px)/.92 var(--display);letter-spacing:-.04em;margin:6px 0 14px}
+.fact p{font-size:18px;line-height:1.42}
+.old{padding-top:64px;background:linear-gradient(#ecd3b9,#f6ddc6 90px)}
+.crop{position:absolute;max-width:none}
+.new{background:#e0655a;color:#fff5ec;padding-bottom:0}.new small{color:#ffe0cf}.new .macro{position:relative;height:84cqi;margin:-6px -26px 0;overflow:clip;-webkit-mask:linear-gradient(transparent,#000 46%);mask:linear-gradient(transparent,#000 46%)}.new .crop{width:205%;left:-66%;top:-154cqi}
+.blue{background:#cfe0ea;color:#28475e}.blue small{color:#3d6f91}
+.time{list-style:none;padding:0;margin-top:8px}.time li{display:flex;align-items:baseline;gap:14px;font:italic 300 32px/1.12 var(--display);letter-spacing:-.02em;padding:9px 0}.time li b{font:400 17px var(--body);width:52px;letter-spacing:0;color:var(--coral);font-weight:500}
+.btn{border-radius:4px 22px 4px 22px;font-weight:500}.btn.full{background:var(--ink);color:#fff3e8;border-color:var(--ink)}.new .btn.full{background:#fff5ec;color:#8f2d27;border-color:#fff5ec}
+.end{background:linear-gradient(#f6ddc6,#efd2b5);padding-bottom:0}[data-count]{justify-content:space-between;--num:italic 300 50px/1 var(--display)}[data-count] div{max-width:none;flex:none}
+.end .shoes{height:58cqi;position:relative;margin:10px -26px 0;overflow:clip;-webkit-mask:linear-gradient(transparent,#000 40%);mask:linear-gradient(transparent,#000 40%)}
+@media(max-height:680px){.names h1{font-size:min(19cqi,72px)}}
+</style></head><body><main class="card">
+<header class="cover" id="cv"><img class="fill" src="art/veil.webp" alt="A bridal bouquet of coral peonies and jasmine on a marble table, with satin shoes and perfume, in morning light">
+<div class="names"><h1><span>Farida</span><span>&amp; Youssef</span></h1><p>Friday 7 May 2027</p></div>
+<canvas id="veil"></canvas>
+<div class="hint"><svg width="22" height="34" viewBox="0 0 22 34" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M11 33V2M3 11L11 2l8 9"/></svg><b>Lift the veil</b><button class="tap" id="auto" type="button">or tap, and we’ll lift it</button></div></header>
+<div class="inside">
+<section class="fact old"><small class="rise">Something old</small><h2 class="rise">The house at Almond Lane</h2><p class="rise">Her grandmother married there too.</p><div class="btns rise"><a class="btn full" data-link="map">Open the map</a></div></section>
+<section class="fact new"><small class="rise">Something new</small><h2 class="rise">Mr. &amp; Mrs.</h2><p class="rise">From about 5:40 PM,<br>Friday 7 May 2027.</p><div class="btns rise"><a class="btn full" data-link="cal">Save the date</a></div><div class="macro"><img class="crop" src="art/veil.webp" alt=""></div></section>
+<section class="fact"><small class="rise">Something borrowed</small><h2 class="rise">Your evening</h2><ol class="time rise"><li><b>5:00</b>Vows in the garden</li><li><b>6:30</b>Lemonade, long shadows</li><li><b>8:00</b>Dinner</li><li><b>9:30</b>Shoes off, dancing</li></ol></section>
+<section class="fact blue"><small class="rise">Something blue</small><h2 class="rise">Blue, if you like</h2><p class="rise">Or any soft colour. White is taken.</p></section>
+<section class="fact end"><div data-count class="rise"></div><h2 class="rise" style="margin-top:44px">Will you be there?</h2><div class="btns rise"><a class="btn full" data-link="yes">With tissues, yes</a><a class="btn" data-link="no">Sadly, no</a></div><p class="rise" style="margin-top:14px;font-size:16px">Replies go to Farida on WhatsApp</p><div class="shoes"><img class="crop" src="art/veil.webp" alt="Ivory satin shoes on the marble table" style="width:150%;left:0;bottom:-34cqi"></div></section><p class="by" style="background:#d9b48f">Made with Lahza</p>
+</div></main>
+<script>window.W={title:"Farida & Youssef's wedding",iso:"2027-05-07T17:00:00+03:00",hours:7,place:"The House at Almond Lane",yes:"I'll be there, tissues in hand. 🤍",no:"I'm so sorry, I can't make it. Thinking of you both that day. 🤍"}</script>
+<script src="kit.js"></script><script>{
+/* A real cloth: a grid of points on springs, hung from above, drawn as tulle. The denser the fold, the whiter it gets. */
+const cv=$("#cv"),c=$("#veil"),NX=40,NY=46,N=NX*NY;let w,h;
+/* embroidery: sprigs scattered on the net, a scalloped lace hem */
+const tex=document.createElement("canvas");tex.width=1024;tex.height=1536;{const g=tex.getContext("2d"),r=seeded(77);g.fillStyle="#000";g.fillRect(0,0,1024,1536);g.strokeStyle=g.fillStyle="#fff";g.lineCap="round";
+ const petal=(x,y,a,l,q)=>{g.save();g.translate(x,y);g.rotate(a);g.beginPath();g.moveTo(0,0);g.quadraticCurveTo(q,-l*.5,0,-l);g.quadraticCurveTo(-q,-l*.5,0,0);g.fill();g.restore()};
+ const bloom=(x,y,s,al)=>{g.globalAlpha=al;const o=r()*6;for(let i=0;i<5;i++)petal(x,y,o+i*1.2566,s,s*.62);g.globalAlpha=1;g.beginPath();g.arc(x,y,s*.16,0,7);g.fill()};
+ const sprig=(x,y,s,al)=>{g.globalAlpha=al;g.lineWidth=2.2;const a=r()*6.3;g.save();g.translate(x,y);g.rotate(a);g.beginPath();g.moveTo(0,0);g.quadraticCurveTo(s*.5,-s*.6,0,-s*1.7);g.stroke();for(let i=1;i<4;i++){petal(s*.2,-s*.42*i,.9,s*.5,s*.2);petal(s*.2,-s*.42*i,-.9,s*.5,s*.2)}g.restore();bloom(x,y,s*.72,al)};
+ for(let i=0;i<74;i++){const y=140+Math.sqrt(r())*1190;sprig(30+r()*964,y,13+r()*11+(y/1536)*12,.38+.42*y/1536)}
+ for(let i=0;i<8;i++){const x=64+i*128;g.globalAlpha=.8;g.lineWidth=4;for(const q of[62,50,38]){g.beginPath();g.arc(x,1452,q,0,Math.PI);g.stroke()}bloom(x,1452,40,1);bloom(x-64,1420,26,.95);for(let k=0;k<9;k++){const t=Math.PI*k/8;g.globalAlpha=1;g.beginPath();g.arc(x+Math.cos(t)*62,1452+Math.sin(t)*62,6.5,0,7);g.fill()}}
+ g.globalAlpha=.85;g.lineWidth=5;g.beginPath();g.moveTo(0,1390);g.lineTo(1024,1390);g.stroke();g.globalAlpha=1}
+const gl=c.getContext("webgl",{premultipliedAlpha:true,antialias:true,alpha:true});
+if(!gl){$("#auto").onclick=openPage;c.style.background="rgb(255 250 244/.8)";document.addEventListener("opened",()=>document.body.classList.add("gone"));return_()}else run();
+function return_(){}
+function run(){
+const sh=(t,s)=>{const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))console.error(gl.getShaderInfoLog(o));return o},P=gl.createProgram();
+gl.attachShader(P,sh(gl.VERTEX_SHADER,"attribute vec3 p;attribute vec3 n;attribute vec2 u;uniform vec2 s;varying vec3 vn;varying vec2 vu;void main(){vn=n;vu=u;gl_Position=vec4(p.x/s.x*2.-1.,1.-p.y/s.y*2.,0.,1.);}"));
+gl.attachShader(P,sh(gl.FRAGMENT_SHADER,`precision highp float;varying vec3 vn;varying vec2 vu;uniform sampler2D t;uniform float a;
+void main(){vec3 n=normalize(vn);float nz=max(abs(n.z),.16);float e=texture2D(t,vu).r;
+ if(vu.y>.945){vec2 q=vec2(fract(vu.x*8.)-.5,(vu.y-.9453)*12.);if(length(vec2(q.x,q.y))>.56)discard;}
+ float d=1.-pow(1.-.56,1./nz);vec2 m=vu*vec2(210.,330.);vec2 g=abs(fract(vec2(m.x+m.y*.5,m.y))-.5);float net=smoothstep(.5,.28,max(g.x,g.y));d*=mix(1.03,.95,net);
+ float hem=smoothstep(.9,.925,vu.y);d=max(d,hem*.62);d=mix(d,1.,e*.72);
+ float l=.93+.1*n.x-.05*n.y;vec3 col=mix(vec3(1.,.975,.945),vec3(1.,.985,.96),e)*clamp(l,.8,1.03);col=mix(vec3(.93,.80,.74),col,smoothstep(.55,.9,l+.08*e));
+ float al=clamp(d,0.,.985)*a;gl_FragColor=vec4(col*al,al);}`));
+gl.linkProgram(P);gl.useProgram(P);
+const pos=new Float32Array(N*3),old=new Float32Array(N*3),nor=new Float32Array(N*3),uv=new Float32Array(N*2),L=[];const id=(i,j)=>j*NX+i;
+const buf=(d,nm,k)=>{const b=gl.createBuffer(),l=gl.getAttribLocation(P,nm);return()=>{gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,d,gl.DYNAMIC_DRAW);gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,k,gl.FLOAT,false,0,0)}};
+const bp=buf(pos,"p",3),bn=buf(nor,"n",3),bu=buf(uv,"u",2);
+const ix=[];for(let j=0;j<NY-1;j++)for(let i=0;i<NX-1;i++){const a=id(i,j),b=a+1,d=a+NX,e=d+1;ix.push(a,b,d,b,e,d)}
+gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,new Uint16Array(ix),gl.STATIC_DRAW);
+gl.bindTexture(gl.TEXTURE_2D,gl.createTexture());gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,tex);for(const[k,v]of[[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE],[gl.TEXTURE_MIN_FILTER,gl.LINEAR]])gl.texParameteri(gl.TEXTURE_2D,k,v);
+gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA);const us=gl.getUniformLocation(P,"s"),ua=gl.getUniformLocation(P,"a");
+const fold=(u,v)=>(Math.sin(u*37+Math.sin(v*2.1)*.9)*.62+Math.sin(u*21+1.3+v*1.1)*.5)*(.55+.55*v);
+function setup(){w=c.clientWidth;h=c.clientHeight;const k=Math.min(devicePixelRatio||1,film?3:2);c.width=w*k;c.height=h*k;gl.viewport(0,0,c.width,c.height);const A=w*.05,hem=film?.8:.86;
+ for(let j=0;j<NY;j++)for(let i=0;i<NX;i++){const q=id(i,j),u=i/(NX-1),v=j/(NY-1);pos[q*3]=(-.1+1.2*u)*w+Math.cos(u*37)*A*.12;pos[q*3+1]=(-.06+(hem+.06+Math.sin(u*3.14)*.035)*v)*h;pos[q*3+2]=fold(u,v)*A;uv[q*2]=u;uv[q*2+1]=v}old.set(pos);
+ L.length=0;const add=(a,b)=>L.push([a,b,Math.hypot(pos[a*3]-pos[b*3],pos[a*3+1]-pos[b*3+1],pos[a*3+2]-pos[b*3+2])]);
+ for(let j=0;j<NY;j++)for(let i=0;i<NX;i++){if(i<NX-1)add(id(i,j),id(i+1,j));if(j<NY-1)add(id(i,j),id(i,j+1));if(i<NX-1&&j<NY-1&&(i+j)%2)add(id(i,j),id(i+1,j+1));if(i<NX-2)add(id(i,j),id(i+2,j))}bu()}
+setup();new ResizeObserver(()=>{if(c.clientWidth!==w||c.clientHeight!==h)setup()}).observe(c);
+let grab=null,fly=0,T=0,lift=0,acc=0;
+function sub(dt){T+=dt;const d2=dt*dt,gy=fly?-(1500+fly*7200):760;if(fly)fly+=dt;
+ for(let q=fly?0:NX;q<N;q++){const a=q*3,v=uv[q*2+1],u=uv[q*2],damp=.985;const wx=Math.sin(T*.9+v*3+u*2)*26*v+(fly?(u-.4)*300:0),wz=Math.sin(T*1.3+u*5+v*2)*60*v;
+  const f=[wx,gy*(fly?.35+.65*v:1),wz+(fold(u,v)*w*.05-pos[a+2])*9];for(let k=0;k<3;k++){const x=pos[a+k];pos[a+k]=x+(x-old[a+k])*damp+f[k]*d2;old[a+k]=x}}
+ if(grab)for(const[q,ox,oy,m]of grab.pts){const a=q*3,tx=grab.x+ox*(1-.35*m),ty=grab.y+oy*(1-.35*m);pos[a]+=(tx-pos[a])*m*.55;pos[a+1]+=(ty-pos[a+1])*m*.55;pos[a+2]+=(34*m-pos[a+2])*.1*m}
+ for(let it=0;it<5;it++)for(const[a,b,r]of L){const i=a*3,j=b*3,dx=pos[j]-pos[i],dy=pos[j+1]-pos[i+1],dz=pos[j+2]-pos[i+2],l=Math.sqrt(dx*dx+dy*dy+dz*dz)||1,pa=!fly&&a<NX?0:1,pb=!fly&&b<NX?0:1;if(!pa&&!pb)continue;const k=(l-r)/l/(pa+pb)*(l<r?.55:1);if(pa){pos[i]+=dx*k;pos[i+1]+=dy*k;pos[i+2]+=dz*k}if(pb){pos[j]-=dx*k;pos[j+1]-=dy*k;pos[j+2]-=dz*k}}}
+function draw(){for(let j=0;j<NY;j++)for(let i=0;i<NX;i++){const q=id(i,j)*3,a=id(Math.max(0,i-1),j)*3,b=id(Math.min(NX-1,i+1),j)*3,d=id(i,Math.max(0,j-1))*3,e=id(i,Math.min(NY-1,j+1))*3;const x1=pos[b]-pos[a],y1=pos[b+1]-pos[a+1],z1=pos[b+2]-pos[a+2],x2=pos[e]-pos[d],y2=pos[e+1]-pos[d+1],z2=pos[e+2]-pos[d+2];nor[q]=y1*z2-z1*y2;nor[q+1]=z1*x2-x1*z2;nor[q+2]=x1*y2-y1*x2}
+ bp();bn();gl.uniform2f(us,w,h);gl.uniform1f(ua,fly?clamp(1.25-fly*.6):1);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);gl.drawElements(gl.TRIANGLES,ix.length,gl.UNSIGNED_SHORT,0)}
+for(let i=0;i<90;i++)sub(1/120);
+loop(cv,dt=>{acc+=dt;while(acc>1/120){sub(1/120);acc-=1/120}draw();if(fly>1.9){document.body.classList.add("gone");return false}});
+function take(x,y){const pts=[];for(let q=NX;q<N;q++){const ox=pos[q*3]-x,oy=pos[q*3+1]-y,m=Math.exp(-(ox*ox+oy*oy)/(2*(w*.17)**2));if(m>.06)pts.push([q,ox,oy,m])}grab={x,y,pts};cv.classList.add("lifting")}
+function away(){if(isOpen())return;grab=null;if(calm){document.body.classList.add("gone")}fly=.001;openPage()}
+gesture(cv,(m,o)=>{if(isOpen())return;if(m=="down"){take(o.x,Math.min(o.y,h*.8));lift=0}if(m=="move"&&grab){grab.x+=o.dx;grab.y+=o.dy;if(o.ty<-h*.36)away()}if(m=="up"&&!isOpen()){grab=null;cv.classList.remove("lifting")}});
+$("#auto").onclick=()=>{if(isOpen()||grab)return;take(w*.5,h*.72);const y=grab.y;tween(1.15,k=>{if(grab){grab.y=y-k*h*.44;grab.x=w*(.5+.1*k)}}).then(away)};
+}}</script></body></html>
